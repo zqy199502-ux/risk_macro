@@ -65,7 +65,7 @@ class ForecastResult:
 
 
 def _trapz(y: np.ndarray, x: np.ndarray) -> float:
-    trapz_func = getattr(np, "trapezoid", np.trapz)
+    trapz_func = np.trapezoid if hasattr(np, "trapezoid") else np.trapz
     return float(trapz_func(y, x))
 
 
