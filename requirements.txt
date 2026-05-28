@@ -1,0 +1,8 @@
+shiny
+shinywidgets
+plotly
+pandas
+numpy
+scipy
+yfinance
+requests
